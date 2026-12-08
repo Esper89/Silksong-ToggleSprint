@@ -5,11 +5,8 @@ long as you're holding a movement key.
 
 ## Installation
 
-You can download this mod from the
-[releases page](https://github.com/Esper89/Silksong-ToggleSprint/releases/latest), below the
-changelog. This mod requires [BepInEx](https://github.com/BepInEx/BepInEx) 5, and is installed to
-your `BepInEx/plugins` directory.
-[Configuration Manager](https://github.com/BepInEx/BepInEx.ConfigurationManager) can be used with
+You can download this mod from the [releases page], below the changelog. This mod requires [BepInEx]
+5, and is installed to your `BepInEx/plugins` directory. [Configuration Manager] can be used with
 this mod.
 
 ## Usage
@@ -51,3 +48,7 @@ Additional permission under GNU AGPL version 3 section 7
 If you modify this Program, or any covered work, by linking or combining it with Hollow Knight:
 Silksong (or a modified version of that program), containing parts covered by the terms of its
 license, the licensors of this Program grant you additional permission to convey the resulting work.
+
+[releases page]: https://github.com/Esper89/Silksong-ToggleSprint/releases/latest
+[BepInEx]: https://github.com/BepInEx/BepInEx
+[Configuration Manager]: https://github.com/BepInEx/BepInEx.ConfigurationManager

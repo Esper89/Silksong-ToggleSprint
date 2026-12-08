@@ -5,12 +5,8 @@ movement key.
 
 ## Installation
 
-This mod requires
-[BepInEx 5](https://thunderstore.io/c/hollow-knight-silksong/p/BepInEx/BepInExPack_Silksong), and is
-installed to your `BepInEx/plugins` directory.
-[Configuration
-Manager](https://thunderstore.io/c/hollow-knight-silksong/p/Yukikaco/BepinExConfigurationManager)
-can be used with this mod.
+This mod requires [BepInEx], and is installed to your `BepInEx/plugins` directory.
+[Configuration Manager] can be used with this mod.
 
 ## Usage
 
@@ -24,8 +20,7 @@ This mod can be disabled by editing its config file or using Configuration Manag
 
 ## Repository
 
-This mod's source code can be found in its
-[GitHub repository](https://github.com/Esper89/Silksong-ToggleSprint).
+This mod's source code can be found in its [GitHub repository].
 
 ## License
 
@@ -46,3 +41,7 @@ Additional permission under GNU AGPL version 3 section 7
 If you modify this Program, or any covered work, by linking or combining it with Hollow Knight:
 Silksong (or a modified version of that program), containing parts covered by the terms of its
 license, the licensors of this Program grant you additional permission to convey the resulting work.
+
+[BepInEx]: https://thunderstore.io/c/hollow-knight-silksong/p/silksong_modding/BepInExPack_Silksong
+[Configuration Manager]: https://thunderstore.io/c/hollow-knight-silksong/p/jakobhellermann/BepInExConfigurationManager
+[GitHub repository]: https://github.com/Esper89/Silksong-ToggleSprint
