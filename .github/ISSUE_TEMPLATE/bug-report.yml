@@ -26,7 +26,7 @@ body:
     attributes:
       label: "Silksong Version"
       description: "What version of Silksong are you running?"
-      placeholder: "1.0.28714"
+      placeholder: "1.0.30000"
     validations:
       required: true
   - type: dropdown
@@ -51,7 +51,7 @@ body:
     attributes:
       label: "Log Lines"
       description: "Please include any relevant lines from your `BepInEx/LogOutput.log` file:"
-      placeholder: "[Error  :   BepInEx] ..."
+      placeholder: "[Error  :   BepInEx] …"
     validations:
       required: false
   - type: textarea
@@ -59,6 +59,6 @@ body:
     attributes:
       label: "Anything else?"
       description: "Do you have any other information to include?"
-      placeholder: "..."
+      placeholder: "…"
     validations:
       required: false

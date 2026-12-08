@@ -36,6 +36,6 @@ body:
     attributes:
       label: "Anything else?"
       description: "Do you have any other information to include?"
-      placeholder: "..."
+      placeholder: "…"
     validations:
       required: false
