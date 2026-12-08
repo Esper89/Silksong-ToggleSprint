@@ -16,7 +16,8 @@ can be used with this mod.
 
 Once this mod is installed, by default, pressing the Dash key while holding down a movement key will
 stick the Dash key down, and it will remain pressed until all movement keys are released. Pressing
-the Dash key again while holding movement keys will toggle it back off.
+the Dash key again while holding movement keys will toggle it back off. Whether or not you will keep
+sprinting while holding only the Up or Down key can be configured.
 
 This mod can be disabled by editing its config file or using Configuration Manager to set
 `Enabled = false` in the `[General]` section.

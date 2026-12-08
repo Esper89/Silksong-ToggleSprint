@@ -12,7 +12,8 @@ To install Toggle Sprint, place the `ToggleSprint` folder (containing `ToggleSpr
 
 Pressing the Dash key while holding down a movement key will stick the Dash key down, and it will
 remain pressed until all movement keys are released. Pressing the Dash key again while holding
-movement keys will toggle it back off.
+movement keys will toggle it back off. Whether or not you will keep sprinting while holding only the
+Up or Down key can be configured.
 
 Toggle Sprint can be configured by editing `Esper89.ToggleSprint.cfg` in your `BepInEx/config`
 folder, or (if you have Configuration Manager installed) in-game by pressing the **F1** key.
