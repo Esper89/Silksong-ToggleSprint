@@ -31,7 +31,7 @@ To build this mod in release mode, run `dotnet build --configuration Release`. T
 
 ## License
 
-Copyright © 2025 Esper Thomson
+Copyright © 2025–2026 Esper Thomson
 
 This program is free software: you can redistribute it and/or modify it under the terms of version
 3 of the GNU Affero General Public License as published by the Free Software Foundation.

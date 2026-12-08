@@ -4,7 +4,7 @@
         <Authors>Esper89</Authors>
         <RootNamespace>ToggleSprint</RootNamespace>
         <AssemblyTitle>Toggle Sprint</AssemblyTitle>
-        <Version>1.0.0</Version>
+        <Version>1.1.0</Version>
         <PackageLicenseExpression>AGPL-3.0-only</PackageLicenseExpression>
     </PropertyGroup>
     <PropertyGroup>

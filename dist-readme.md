@@ -1,4 +1,4 @@
-# Toggle Sprint v1.0.0
+# Toggle Sprint v1.1.0
 
 Toggle Sprint is a Silksong mod that lets you keep sprinting without holding down the Dash key as
 long as you're holding a movement key.
@@ -24,7 +24,7 @@ Toggle Sprint's source code and documentation can be found in its [GitHub reposi
 
 ## License
 
-Copyright © 2025 Esper Thomson
+Copyright © 2025–2026 Esper Thomson
 
 This program is free software: you can redistribute it and/or modify it under the terms of version
 3 of the GNU Affero General Public License as published by the Free Software Foundation.
