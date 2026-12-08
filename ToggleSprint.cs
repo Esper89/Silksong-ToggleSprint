@@ -25,6 +25,12 @@ sealed partial class Mod : BaseUnityPlugin
     {
         internal bool Enabled => this._enabled.Value;
         ConfigEntry<bool> _enabled = file.Bind("General", "Enabled", true, "Enable toggle sprint");
+
+        internal bool IncludeVerticalKeys => this._includeVerticalKeys.Value;
+        ConfigEntry<bool> _includeVerticalKeys = file.Bind(
+            "General", "IncludeVerticalKeys", true, "Keep sprinting while the up and down keys " +
+            "are held, in addition to the left and right keys"
+        );
     }
 
     bool sprinting = false;
@@ -50,8 +56,10 @@ sealed partial class Mod : BaseUnityPlugin
             if (a == null) return false;
 
             var dashIsPressed = a.Dash.IsPressed;
-            var moveIsPressed = a.Up.IsPressed || a.Down.IsPressed ||
-                a.Right.IsPressed || a.Left.IsPressed;
+
+            var vertical = a.Up.IsPressed || a.Down.IsPressed;
+            var horizontal = a.Right.IsPressed || a.Left.IsPressed;
+            var moveIsPressed = horizontal || (this.Config.IncludeVerticalKeys ? vertical : false);
 
             if (this.sprinting && dashIsPressed && !this.dashPressedPrev) this.sprinting = false;
             else if (dashIsPressed) this.sprinting = true;
